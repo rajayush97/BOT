@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "question": "How can I reset my account password?",
+    "aliases": ["forgot password", "reset password link", "can't log in", "change my password"],
+    "answer": "Click 'Forgot Password' on the login page and follow the email link."
+  },
+  {
+    "id": 2,
+    "question": "What is your refund policy?",
+    "aliases": ["refunds", "money back", "return policy", "get a refund"],
+    "answer": "We offer a 14-day no-questions-asked refund. Email billing@yourdomain.com with your order ID."
+  },
+  {
+    "id": 3,
+    "question": "How do I contact support?",
+    "aliases": ["support email", "help desk", "reach support", "customer service contact"],
+    "answer": "Email support@yourdomain.com or use the in-app Help → Contact Support."
+  }
+]

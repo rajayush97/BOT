@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn.lock
+
+# Vite build
+client/dist/
+
+# Env & OS
+.env
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Model caches (transformers etc.)
+.cache/
+**/.cache/
